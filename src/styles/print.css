@@ -1,0 +1,266 @@
+/* =========================================================================
+   A4 printable invitation — used by "Download Wedding Invitation PDF"
+   (browser print → Save as PDF). Only .print-root is printed.
+   ========================================================================= */
+@page {
+  size: A4 portrait;
+  margin: 0;
+}
+
+@media print {
+  html,
+  body {
+    width: 210mm;
+    height: 297mm;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: #fff8e9 !important;
+    overflow: visible !important;
+  }
+  body * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+    animation: none !important;
+    transition: none !important;
+  }
+  #root {
+    display: none !important;
+  }
+  .print-root {
+    display: block !important;
+  }
+}
+
+.pi-page {
+  width: 210mm;
+  height: 296mm; /* a hair under A4 so browsers never spill to a 2nd page */
+  padding: 9mm;
+  overflow: hidden;
+  background: #8f1825;
+  background-image:
+    radial-gradient(ellipse at 50% 0%, rgba(255, 220, 170, 0.2), transparent 60%),
+    repeating-linear-gradient(90deg, rgba(0, 0, 0, 0.04) 0 1px, transparent 1px 4px);
+  color: #39251d;
+  font-family: var(--font-body);
+  page-break-after: avoid;
+  break-after: avoid;
+}
+.pi-border {
+  position: relative;
+  height: 100%;
+  padding: 14mm 15mm 10mm;
+  background: #fff8e9;
+  background-image: radial-gradient(ellipse at center, #fffcf4, #f5ebd7 80%);
+  border: 1.2mm double #c6a15b;
+  outline: 0.4mm solid #c6a15b;
+  outline-offset: -3.2mm;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  overflow: hidden;
+}
+.pi-border .corner {
+  width: 24mm;
+  height: 24mm;
+}
+.pi-watermark {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  opacity: 0.08;
+  width: 150mm;
+  height: 150mm;
+}
+.pi-border > *:not(.corner):not(.pi-watermark) {
+  position: relative;
+  z-index: 1;
+}
+.pi-head {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.pi-invocation {
+  margin: 0 0 1mm;
+  color: #8f1825;
+  font-family: var(--font-bengali);
+  font-size: 10.5pt;
+}
+.pi-shubho {
+  margin: 1mm 0 0;
+  font-family: var(--font-bengali);
+  font-size: 34pt;
+  color: #8f1825;
+  line-height: 1.15;
+}
+.pi-sub {
+  margin: 0;
+  font-family: var(--font-bengali);
+  font-size: 11pt;
+  color: #6b4f3f;
+}
+.pi-names {
+  margin-top: 4mm;
+  width: 100%;
+}
+.pi-hosts {
+  margin: 0 0 1mm;
+  font-size: 11pt;
+  font-style: italic;
+}
+.pi-line {
+  margin: 0 auto;
+  font-size: 11.5pt;
+  max-width: 150mm;
+  line-height: 1.5;
+}
+.pi-line:lang(bn) {
+  font-family: var(--font-bengali);
+  font-size: 10.5pt;
+}
+.pi-couple {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6mm;
+  margin: 3mm 0;
+}
+.pi-couple > div {
+  flex: 1;
+}
+.pi-couple .shankha-pola {
+  flex: none;
+}
+.pi-script {
+  margin: 0;
+  font-family: var(--font-script);
+  font-size: 26pt;
+  color: #8f1825;
+  line-height: 1.1;
+}
+.pi-bn {
+  margin: 0;
+  font-family: var(--font-bengali);
+  font-size: 13pt;
+  color: #5a1020;
+  font-weight: 600;
+}
+.pi-parents {
+  margin: 0.5mm 0 0;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: #6b4f3f;
+}
+.pi-dates {
+  margin: 3mm 0 0.5mm;
+  font-family: var(--font-display);
+  font-size: 13pt;
+  font-weight: 700;
+  color: #5a1020;
+  letter-spacing: 0.04em;
+}
+.pi-dates span,
+.pi-place span {
+  font-family: var(--font-bengali);
+  letter-spacing: 0;
+}
+.pi-place {
+  margin: 0;
+  font-size: 10.5pt;
+  color: #6b4f3f;
+}
+.pi-programme,
+.pi-contacts {
+  width: 100%;
+  margin-top: 4mm;
+}
+.pi-programme h2,
+.pi-contacts h2 {
+  font-family: var(--font-display);
+  font-size: 12pt;
+  color: #8f1825;
+  margin: 0 0 2mm;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+.pi-programme h2 span,
+.pi-contacts h2 span {
+  font-family: var(--font-bengali);
+  text-transform: none;
+  letter-spacing: 0;
+}
+.pi-programme table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 10pt;
+  text-align: left;
+}
+.pi-programme td {
+  padding: 2mm 2.5mm;
+  border-top: 0.3mm solid rgba(198, 161, 91, 0.8);
+  vertical-align: top;
+}
+.pi-programme tr:last-child td {
+  border-bottom: 0.3mm solid rgba(198, 161, 91, 0.8);
+}
+.pi-programme td > strong,
+.pi-programme td > span {
+  display: block;
+}
+.pi-programme [lang="bn"] {
+  font-family: var(--font-bengali);
+  font-size: 9.5pt;
+  color: #5a1020;
+}
+.pi-date {
+  width: 26%;
+  color: #8f1825;
+}
+.pi-event {
+  width: 34%;
+}
+.pi-event strong {
+  color: #5a1020;
+}
+.pi-detail {
+  font-size: 9.5pt;
+}
+.pi-time,
+.pi-venue {
+  display: block;
+}
+.pi-tba {
+  font-style: italic;
+  color: #7a6252;
+}
+.pi-contacts p {
+  margin: 0;
+  font-size: 10pt;
+}
+.pi-foot {
+  margin-top: auto;
+  padding-top: 3mm;
+}
+.pi-foot p {
+  margin: 0;
+  font-size: 10.5pt;
+  color: #5a1020;
+}
+.pi-foot p[lang="bn"] {
+  font-family: var(--font-bengali);
+  font-size: 11pt;
+  font-weight: 600;
+}
+.pi-families {
+  margin-top: 1mm !important;
+  font-style: italic;
+}
+.pi-year {
+  margin-top: 1.5mm !important;
+  font-family: var(--font-bengali);
+  color: #c6a15b !important;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+}
