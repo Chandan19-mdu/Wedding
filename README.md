@@ -19,7 +19,6 @@ A bilingual (English / বাংলা) digital wedding invitation website built
 - Four-day event timeline with times, venues and Google Maps directions
 - Photo gallery with a lightbox: arrow keys, swipe on mobile, and photos load only as you scroll
 - A decorative "Your Presence is Requested" invitation message in English and Bengali
-- WhatsApp and call buttons for each contact
 - Printable A4 invitation card in both languages ("Download Wedding Invitation PDF")
 - Optional background music with play/pause, mute and volume. It only starts after the guest clicks.
 - Sticky navigation, mobile menu, back-to-top button and keyboard-accessible controls
@@ -44,7 +43,6 @@ A bilingual (English / বাংলা) digital wedding invitation website built
 | Google Maps directions | `events[...].venue.mapsQuery`: the text to search on Google Maps, e.g. `"Venue Name, Tarakeshwar, Hooghly"` |
 | Countdown start time | `wedding.countdownTarget`, e.g. `"2027-02-22T19:30:00+05:30"` |
 | Our Story | `story`. Set `isSample: false` once the real text is in. |
-| Phone numbers | `contacts[...].phone`, e.g. `"+91 98765 43210"`. A missing number hides that contact. |
 | "Your Presence is Requested" message | `invitation` (heading, paragraphs, optional signature) |
 | Music | `music.src` (see below) |
 | Default language | `language.default` (`"en"` or `"bn"`) |
@@ -121,7 +119,7 @@ The workflow sets the correct base path from the repository name automatically, 
 ```
 src/
   components/      Navbar, InvitationCover, Hero, Countdown, EventTimeline, OurStory,
-                   Gallery, Lightbox, Invitation, Venue, Contact, MusicPlayer, Footer,
+                   Gallery, Lightbox, Invitation, Venue, MusicPlayer, Footer,
                    LanguageSwitcher, InvitationDownload, PrintableInvitation,
                    Ornaments (SVG alpana, lotus, shankha-pola, marigold, mandap…)
   context/         LanguageContext (English / Bengali switching)
@@ -129,7 +127,7 @@ src/
                    translations/en.js, translations/bn.js
   hooks/           active-section + scroll-reveal helpers
   styles/          global.css, animations.css, print.css
-  utils/helpers.js dates, Bengali numerals, phone/WhatsApp/Maps links
+  utils/helpers.js dates, Bengali numerals, Google Maps links
 public/
   images/          your photos
   audio/           your music
@@ -139,6 +137,6 @@ public/
 ## Privacy & performance
 
 - No trackers or analytics. Search engines are asked not to index the site (`noindex`).
-- Note that a public GitHub repository and website can be seen by anyone with the link. Only add phone numbers and photos you are comfortable sharing that way.
+- A public GitHub repository and website can be seen by anyone with the link. Only add details and photos you are comfortable sharing that way.
 - Images load lazily as guests scroll. Fonts come from Google Fonts with `display=swap`. The JavaScript bundle is about 70 KB gzipped.
 - Respects the device's "reduce motion" setting, and all controls work with a keyboard.

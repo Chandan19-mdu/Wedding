@@ -171,13 +171,11 @@
   font-size: 10.5pt;
   color: #6b4f3f;
 }
-.pi-programme,
-.pi-contacts {
+.pi-programme {
   width: 100%;
   margin-top: 4mm;
 }
-.pi-programme h2,
-.pi-contacts h2 {
+.pi-programme h2 {
   font-family: var(--font-display);
   font-size: 12pt;
   color: #8f1825;
@@ -185,8 +183,7 @@
   letter-spacing: 0.12em;
   text-transform: uppercase;
 }
-.pi-programme h2 span,
-.pi-contacts h2 span {
+.pi-programme h2 span {
   font-family: var(--font-bengali);
   text-transform: none;
   letter-spacing: 0;
@@ -234,10 +231,6 @@
 .pi-tba {
   font-style: italic;
   color: #7a6252;
-}
-.pi-contacts p {
-  margin: 0;
-  font-size: 10pt;
 }
 .pi-foot {
   margin-top: auto;

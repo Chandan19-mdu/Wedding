@@ -12,7 +12,6 @@
   --brown: #39251d;
   --brown-soft: #6b4f3f;
   --white-shankha: #fbf5ea;
-  --whatsapp: #1f8f4e;
 
   --font-display: "Cinzel", "Tiro Bangla", "Noto Serif Bengali", Georgia, serif;
   --font-body: "Cormorant Garamond", "Noto Serif Bengali", "Tiro Bangla", Georgia, serif;
@@ -302,19 +301,6 @@ p {
 .btn-outline:hover {
   background: var(--maroon);
   color: var(--ivory);
-}
-.btn-whatsapp {
-  background: var(--whatsapp);
-  color: #fff;
-  border-color: var(--whatsapp);
-}
-.btn-whatsapp--outline {
-  background: transparent;
-  color: var(--whatsapp);
-}
-.btn-whatsapp--outline:hover {
-  background: var(--whatsapp);
-  color: #fff;
 }
 .btn-disabled {
   background: transparent;
@@ -641,14 +627,17 @@ p {
   position: relative;
   z-index: 2;
   flex: 1;
-  display: grid;
-  place-items: center;
-  padding: 8px 16px 24px;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  padding: 4px 16px 20px;
   overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
 }
 
 .envelope {
   position: relative;
+  margin: auto; /* centres when it fits, scrolls (without clipping) when it doesn't */
   width: min(520px, 100%);
   transform-style: preserve-3d;
   transition:
@@ -800,19 +789,147 @@ p {
   gap: 2px;
   opacity: 0.85;
 }
-@media (max-height: 700px) {
+.cover .lotus {
+  width: 72px;
+  height: auto;
+}
+/* Shorter screens: shrink the envelope step by step so it fits without cropping */
+@media (max-height: 780px) {
+  .envelope-flap {
+    height: 100px;
+  }
   .envelope-card {
     padding-top: 124px;
-    padding-bottom: 56px;
-  }
-  .envelope-flap {
-    height: 92px;
-  }
-  .cover-names .script-name {
-    font-size: 2rem;
+    padding-bottom: 50px;
   }
   .cover-title {
-    font-size: 2.4rem;
+    font-size: clamp(2.2rem, 8vw, 2.8rem);
+  }
+  .cover-names .script-name {
+    font-size: clamp(1.8rem, 7vw, 2.3rem);
+  }
+  .cover .lotus {
+    width: 56px;
+  }
+  .cover-meta {
+    margin-bottom: 1.1rem;
+  }
+}
+@media (max-height: 660px) {
+  .cover-topbar {
+    padding: 8px 12px;
+  }
+  .envelope-flap {
+    height: 82px;
+  }
+  .wax-seal {
+    width: 54px;
+    height: 54px;
+    bottom: -22px;
+    font-size: 1rem;
+  }
+  .envelope-card {
+    padding: 102px 20px 42px;
+  }
+  .invocation {
+    font-size: 0.85rem;
+    margin-bottom: 0.1rem;
+  }
+  .cover .lotus {
+    width: 44px;
+  }
+  .cover-title {
+    font-size: clamp(2rem, 7.4vw, 2.4rem);
+    margin: 0 0 0.2rem;
+  }
+  .cover-names .script-name {
+    font-size: clamp(1.6rem, 6.4vw, 2rem);
+  }
+  .cover-amp {
+    font-size: 1.1rem;
+  }
+  .cover-names {
+    margin-bottom: 0.5rem;
+  }
+  .cover-date {
+    font-size: 0.95rem;
+  }
+  .cover-place {
+    font-size: 0.95rem;
+  }
+  .cover-meta {
+    margin-bottom: 0.9rem;
+  }
+  .cover-open-btn {
+    min-height: 48px;
+    font-size: 0.9rem;
+    padding: 0.6em 1.4em;
+  }
+  .cover-marigolds {
+    bottom: 10px;
+  }
+}
+/* Phones held sideways / very short screens: wider, flatter envelope */
+@media (max-height: 520px) {
+  .envelope {
+    width: min(660px, 100%);
+  }
+  .envelope-flap {
+    height: 58px;
+  }
+  .wax-seal {
+    width: 44px;
+    height: 44px;
+    bottom: -18px;
+    font-size: 0.85rem;
+  }
+  .envelope-card {
+    padding: 66px 24px 26px;
+  }
+  .cover .lotus,
+  .cover-marigolds {
+    display: none;
+  }
+  .cover-title {
+    font-size: 1.9rem;
+  }
+  .cover-names {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0 12px;
+  }
+  .cover-names .script-name {
+    font-size: 1.7rem;
+  }
+  .cover-meta {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0 12px;
+    margin-bottom: 0.7rem;
+  }
+}
+
+/* Slowly turning alpana flowers on the opening screen */
+.cover-panel-alpana {
+  animation: spin-slow 70s linear infinite;
+}
+.cover-panel--right .cover-panel-alpana {
+  animation-direction: reverse;
+}
+.envelope-watermark {
+  animation: spin-slow 90s linear infinite;
+}
+.cover-marigolds .marigold {
+  animation: spin-plain 9s linear infinite;
+}
+.cover-marigolds .marigold:nth-child(2) {
+  animation-direction: reverse;
+}
+@keyframes spin-plain {
+  to {
+    transform: rotate(360deg);
   }
 }
 
@@ -2375,68 +2492,6 @@ p {
 }
 
 /* ------------------------------------------------------------------ */
-/* Contact                                                             */
-/* ------------------------------------------------------------------ */
-.contact-empty {
-  text-align: center;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 12px;
-  color: var(--brown-soft);
-  font-size: 1.1rem;
-  max-width: 520px;
-  margin: 0 auto;
-  padding: 32px 24px;
-  border: 1px dashed var(--gold);
-  border-radius: var(--radius-lg);
-  background: rgba(255, 255, 255, 0.5);
-}
-
-.contact-grid {
-  list-style: none;
-  padding: 0;
-  margin: 0;
-  display: grid;
-  gap: 20px;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-}
-.contact-card {
-  text-align: center;
-  padding: 30px 22px;
-  border-radius: var(--radius-lg);
-  background: linear-gradient(180deg, #fffdf7, var(--cream));
-  box-shadow: var(--shadow-gold);
-}
-.contact-avatar {
-  width: 62px;
-  height: 62px;
-  margin: 0 auto 12px;
-  display: grid;
-  place-items: center;
-  border-radius: 50%;
-  background: linear-gradient(135deg, var(--vermilion), var(--maroon));
-  color: var(--gold-light);
-  border: 2px solid var(--gold);
-}
-.contact-card h3 {
-  font-size: 1.25rem;
-  margin-bottom: 0.2rem;
-}
-.contact-phone a {
-  color: var(--brown);
-  text-decoration: none;
-  font-weight: 600;
-  font-variant-numeric: tabular-nums;
-}
-.contact-actions {
-  display: flex;
-  gap: 10px;
-  justify-content: center;
-  flex-wrap: wrap;
-}
-
-/* ------------------------------------------------------------------ */
 /* Invitation download                                                 */
 /* ------------------------------------------------------------------ */
 .invitation-dl {
@@ -2703,9 +2758,7 @@ p {
 .event-card,
 .person-card,
 .story-content,
-.venue-card,
-.contact-card,
-.contact-empty {
+.venue-card {
   outline: 1.5px dashed rgba(143, 24, 37, 0.32);
   outline-offset: -9px;
 }
@@ -2750,4 +2803,17 @@ p {
 .footer > .garland,
 .saree-border + .section > .garland {
   top: 28px;
+}
+
+/* Portrait phones: show the turning alpana above and below the envelope */
+@media (max-width: 600px) and (min-aspect-ratio: 0/1) and (orientation: portrait) {
+  .cover-panel--left .cover-panel-alpana {
+    top: 4%;
+    left: 100%;
+  }
+  .cover-panel--right .cover-panel-alpana {
+    top: 4%;
+    left: 0;
+    animation-direction: normal; /* both halves turn together as one flower */
+  }
 }

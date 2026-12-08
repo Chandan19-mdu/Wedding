@@ -55,10 +55,10 @@ export default function InvitationCover({ onOpen, onDone }) {
       aria-describedby="cover-desc"
     >
       <div className="cover-panel cover-panel--left" aria-hidden="true">
-        <Alpana size={520} className="cover-panel-alpana" color="rgba(198,161,91,.35)" accent="rgba(255,248,233,.12)" />
+        <Alpana size={520} className="cover-panel-alpana" color="rgba(198,161,91,.5)" accent="rgba(255,248,233,.16)" />
       </div>
       <div className="cover-panel cover-panel--right" aria-hidden="true">
-        <Alpana size={520} className="cover-panel-alpana" color="rgba(198,161,91,.35)" accent="rgba(255,248,233,.12)" />
+        <Alpana size={520} className="cover-panel-alpana" color="rgba(198,161,91,.5)" accent="rgba(255,248,233,.16)" />
       </div>
       <GoldParticles count={22} />
 

@@ -12,7 +12,6 @@ export const NAV_ITEMS = [
   { id: "gallery", key: "nav.gallery" },
   { id: "venue", key: "nav.venue" },
   { id: "invite", key: "nav.invite" },
-  { id: "contact", key: "nav.contact" },
 ];
 const IDS = NAV_ITEMS.map((n) => n.id);
 

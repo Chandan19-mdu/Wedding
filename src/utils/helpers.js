@@ -69,33 +69,6 @@ export function mapsUrl(query) {
   return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(query.trim())}`;
 }
 
-/** Digits-only international phone number (e.g. "919876543210"), or "" if invalid. */
-export function phoneDigits(phone) {
-  if (!has(phone)) return "";
-  const trimmed = phone.trim();
-  let digits = trimmed.replace(/\D/g, "");
-  if (trimmed.startsWith("00")) digits = digits.slice(2);
-  else if (!trimmed.startsWith("+")) {
-    digits = digits.replace(/^0+/, "");
-    if (digits.length === 10) digits = (config.defaultCountryCode || "91") + digits;
-  }
-  return digits.length >= 8 && digits.length <= 15 ? digits : "";
-}
-
-/** "+91 98765 43210" for Indian numbers, "+<digits>" otherwise. */
-export function formatPhone(phone) {
-  const d = phoneDigits(phone);
-  if (!d) return "";
-  if (d.startsWith("91") && d.length === 12) return `+91 ${d.slice(2, 7)} ${d.slice(7)}`;
-  return `+${d}`;
-}
-
-export function whatsappUrl(phone, message) {
-  const d = phoneDigits(phone);
-  if (!d) return "";
-  return `https://wa.me/${d}${message ? `?text=${encodeURIComponent(message)}` : ""}`;
-}
-
 /** Resolve a path inside /public so it works under the GitHub Pages sub-path. */
 export function asset(path) {
   if (!has(path)) return "";

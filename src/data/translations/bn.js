@@ -11,7 +11,6 @@ const bn = {
     gallery: "ছবি",
     venue: "স্থান",
     invite: "নিমন্ত্রণ",
-    contact: "যোগাযোগ",
     menu: "মেনু খুলুন",
     close: "মেনু বন্ধ করুন",
     main: "প্রধান মেনু",
@@ -97,15 +96,6 @@ const bn = {
     openMap: "গুগল ম্যাপে খুলুন",
   },
 
-  contact: {
-    kicker: "যেকোনো প্রয়োজনে",
-    title: "যোগাযোগ",
-    whatsapp: "হোয়াটসঅ্যাপ",
-    call: "ফোন করুন",
-    none: "যোগাযোগের নম্বর শীঘ্রই জানানো হবে।",
-    waMessage: "নমস্কার! {groom} ও {bride}-র বিয়ের ব্যাপারে লিখছি।",
-  },
-
   music: {
     play: "গান চালান",
     pause: "গান থামান",
@@ -128,7 +118,6 @@ const bn = {
     inviteLine: "request the honour of your presence at the wedding of",
     inviteLineBn: "আপনাকে সাদর আমন্ত্রণ জানাই",
     programme: "অনুষ্ঠানসূচি",
-    contacts: "যোগাযোগ",
   },
 
   footer: {

@@ -11,7 +11,6 @@ const en = {
     gallery: "Gallery",
     venue: "Venue",
     invite: "Invitation",
-    contact: "Contact",
     menu: "Open menu",
     close: "Close menu",
     main: "Main navigation",
@@ -97,15 +96,6 @@ const en = {
     openMap: "Open in Google Maps",
   },
 
-  contact: {
-    kicker: "We are here to help",
-    title: "Contact",
-    whatsapp: "WhatsApp",
-    call: "Call",
-    none: "Contact numbers will be shared soon.",
-    waMessage: "Namaskar! I'm writing about the wedding of {groom} & {bride}.",
-  },
-
   music: {
     play: "Play music",
     pause: "Pause music",
@@ -128,7 +118,6 @@ const en = {
     inviteLine: "request the honour of your presence at the wedding of",
     inviteLineBn: "আপনাকে সাদর আমন্ত্রণ জানাই",
     programme: "Programme",
-    contacts: "Contacts",
   },
 
   footer: {

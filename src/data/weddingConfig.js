@@ -11,7 +11,6 @@
  *  • Photos:  put image files in  public/images/  and write the file name,
  *    e.g.  photo: "images/couple.jpg"
  *  • Music:  put an audio file in  public/audio/  and write  src: "audio/song.mp3"
- *  • Phone numbers:  include the country code, e.g.  "+91 98765 43210"
  *  • You can write {groom} or {bride} inside messages; they're replaced
  *    with the short names below.
  *
@@ -248,21 +247,11 @@ const weddingConfig = {
   },
 
   /* ------------------------------------------------------------------ */
-  /*  Contacts — a button is hidden while its phone number is empty     */
-  /* ------------------------------------------------------------------ */
-  contacts: [
-    { id: "groom", role: { en: "Groom", bn: "বর" }, name: { en: "Chandan Banerjee", bn: "চন্দন ব্যানার্জী" }, phone: "" },
-    { id: "bride", role: { en: "Bride", bn: "কনে" }, name: { en: "Isheetaa Seal", bn: "ঈশিতা শীল" }, phone: "" },
-  ],
-  // Used when a number is written without a country code (India = 91)
-  defaultCountryCode: "91",
-
-  /* ------------------------------------------------------------------ */
   /*  Background music — only use music you have the right to use.      */
   /*  Leave src empty to hide the music player.                         */
   /* ------------------------------------------------------------------ */
   music: {
-    src: "", // e.g. "audio/shehnai.mp3"
+    src: "audio/song.mp3", // e.g. "audio/shehnai.mp3"
     title: { en: "Wedding music", bn: "বিয়ের সুর" },
     credit: "", // e.g. "Composer name — licence"
     defaultVolume: 0.5,

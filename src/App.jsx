@@ -11,7 +11,6 @@ import OurStory from "./components/OurStory.jsx";
 import Gallery from "./components/Gallery.jsx";
 import Venue from "./components/Venue.jsx";
 import Invitation from "./components/Invitation.jsx";
-import Contact from "./components/Contact.jsx";
 import { SareeBorder } from "./components/SectionHeading.jsx";
 import InvitationDownload from "./components/InvitationDownload.jsx";
 import Footer, { BackToTop } from "./components/Footer.jsx";
@@ -60,7 +59,6 @@ export default function App() {
           <SareeBorder />
           <Venue />
           <Invitation />
-          <Contact />
           <InvitationDownload />
         </main>
         <Footer />

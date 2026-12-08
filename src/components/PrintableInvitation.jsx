@@ -1,7 +1,7 @@
 import { createPortal } from "react-dom";
 import config from "../data/weddingConfig.js";
 import translations from "../data/translations.js";
-import { pick, fill, formatDate, formatDateRange, formatPhone, phoneDigits, hasField, num } from "../utils/helpers.js";
+import { pick, fill, formatDate, formatDateRange, hasField, num } from "../utils/helpers.js";
 import { Alpana, Lotus, FrameCorners, ShankhaPola } from "./Ornaments.jsx";
 
 /**
@@ -32,7 +32,6 @@ function Time({ c }) {
 export default function PrintableInvitation() {
   const { groom, bride } = config.couple;
   const { wedding, families, welcome } = config;
-  const contacts = config.contacts.filter((c) => phoneDigits(c.phone));
 
   return createPortal(
     <div className="print-root" aria-hidden="true">
@@ -108,22 +107,6 @@ export default function PrintableInvitation() {
               </tbody>
             </table>
           </section>
-
-          {contacts.length > 0 && (
-            <section className="pi-contacts">
-              <h2>
-                Contacts · <span lang="bn">যোগাযোগ</span>
-              </h2>
-              <p>
-                {contacts.map((c, i) => (
-                  <span key={c.id}>
-                    {i > 0 && "  ·  "}
-                    {en(c.name) || en(c.role)}: {formatPhone(c.phone)}
-                  </span>
-                ))}
-              </p>
-            </section>
-          )}
 
           <footer className="pi-foot">
             <p lang="bn">আপনার উপস্থিতি ও আশীর্বাদ আমাদের একান্ত কাম্য</p>
