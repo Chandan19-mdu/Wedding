@@ -42,7 +42,7 @@ const weddingConfig = {
       photo: "", // e.g. "images/bride.jpg"
     },
     // Main couple photograph used on the welcome section
-    photo: "", // e.g. "images/couple.jpg"
+    photo: "images/couple1.jpg", // e.g. "images/couple.jpg"
   },
 
   /* ------------------------------------------------------------------ */
