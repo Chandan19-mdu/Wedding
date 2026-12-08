@@ -30,7 +30,7 @@ const weddingConfig = {
         en: "Son of Shri Ram Chandra Banerjee & Smt. Sarbani Banerjee",
         bn: "শ্রী রামচন্দ্র ব্যানার্জী ও শ্রীমতী সর্বাণী ব্যানার্জীর পুত্র",
       },
-      photo: "", // e.g. "images/groom.jpg"
+      photo: "images/groom.jpg", // e.g. "images/groom.jpg"
     },
     bride: {
       name: { en: "Isheetaa Seal", bn: "ঈশিতা শীল" },
@@ -39,7 +39,7 @@ const weddingConfig = {
         en: "Daughter of Shri Bijan Seal & Smt. Jaylakshmi Seal",
         bn: "শ্রী বিজন শীল ও শ্রীমতী জয়লক্ষ্মী শীলের কন্যা",
       },
-      photo: "", // e.g. "images/bride.jpg"
+      photo: "images/bride.jpg", // e.g. "images/bride.jpg"
     },
     // Main couple photograph used on the welcome section
     photo: "images/couple1.jpg", // e.g. "images/couple.jpg"
