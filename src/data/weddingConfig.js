@@ -222,8 +222,8 @@ const weddingConfig = {
   /*  While the list is empty, decorative placeholders are shown.       */
   /* ------------------------------------------------------------------ */
   gallery: {
-    photos: [],
-    placeholderCount: 8,
+    photos: [{ src: "images/gallery/1.jpg", alt: { en: "...", bn: "..." },  width: 1200, height: 1600 }],
+    placeholderCount: 5,
   },
 
   /* ------------------------------------------------------------------ */
