@@ -222,7 +222,9 @@ const weddingConfig = {
   /*  While the list is empty, decorative placeholders are shown.       */
   /* ------------------------------------------------------------------ */
   gallery: {
-    photos: [{ src: "images/gallery/1.jpg", alt: { en: "...", bn: "..." },  width: 1200, height: 1600 }],
+    photos: [{ src: "images/gallery/1.jpg", alt: { en: "...", bn: "..." },  width: 1200, height: 1600 },
+            { src: "images/gallery/2.jpg", alt: { en: "...", bn: "..." },   width: 1200, height: 1600 },
+            { src: "images/gallery/3.jpg", alt: { en: "...", bn: "..." },   width: 1200, height: 1600 }   ],
     placeholderCount: 5,
   },
 
