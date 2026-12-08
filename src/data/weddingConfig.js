@@ -13,7 +13,6 @@
  *  • Music:  put an audio file in  public/audio/  and write  src: "audio/song.mp3"
  *  • You can write {groom} or {bride} inside messages; they're replaced
  *    with the short names below.
- *
  *  Save the file. The website updates on the next build or deploy.
  * ========================================================================== */
 
