@@ -126,10 +126,10 @@ const weddingConfig = {
       date: "2027-02-23",
       motif: "palki",
       title: { en: "Bidai Ceremony", bn: "বিদায় অনুষ্ঠান" },
-      ceremonies: [{ name: { en: "Bidai Ceremony", bn: "বিদায়" }, time: { en: "Afternoon", bn: "দুপুর" } }],
+      ceremonies: [{ name: { en: "Bidai Ceremony", bn: "বিদায়" }, time: { en: "Morning", bn: "সকাল" } }],
       description: {
-        en: "In the afternoon, with tearful smiles and her family's blessings, the bride bids a tender farewell to her parental home and steps into a beautiful new chapter of her life.",
-        bn: "দুপুরে পরিবারের আশীর্বাদ আর চোখের জলে মেশানো হাসি নিয়ে বাপের বাড়িকে বিদায় জানিয়ে নববধূ পা রাখবেন নতুন জীবনের সুন্দর পথে।",
+        en: "In the Morning, with tearful smiles and her family's blessings, the bride bids a tender farewell to her parental home and steps into a beautiful new chapter of her life.",
+        bn: "সকাল পরিবারের আশীর্বাদ আর চোখের জলে মেশানো হাসি নিয়ে বাপের বাড়িকে বিদায় জানিয়ে নববধূ পা রাখবেন নতুন জীবনের সুন্দর পথে।",
       },
       venue: { name: { en: "", bn: "" }, address: { en: "", bn: "" }, mapsQuery: "" },
     },
@@ -138,10 +138,10 @@ const weddingConfig = {
       date: "2027-02-24",
       motif: "thala",
       title: { en: "Vat / Kapor Ceremony", bn: "ভাত-কাপড় অনুষ্ঠান" },
-      ceremonies: [{ name: { en: "Vat / Kapor Ceremony", bn: "ভাত-কাপড়" }, time: { en: "Evening", bn: "সন্ধ্যা" } }],
+      ceremonies: [{ name: { en: "Vat / Kapor Ceremony", bn: "ভাত-কাপড়" }, time: { en: "Afternoon", bn: "দুপুর" } }],
       description: {
-        en: "In the evening, the groom offers his bride a plate of rice and a new saree — a timeless Bengali promise to cherish her, care for her and provide for her, always.",
-        bn: "সন্ধ্যায় বর নববধূর হাতে ভাত ও নতুন শাড়ি তুলে দিয়ে আজীবন তাঁর ভরণপোষণ ও যত্নের অঙ্গীকার করবেন — চিরন্তন বাঙালি রীতির এক মধুর মুহূর্ত।",
+        en: "In the Afternoon, the groom offers his bride a plate of rice and a new saree — a timeless Bengali promise to cherish her, care for her and provide for her, always.",
+        bn: "দুপুরবেলা বর নববধূর হাতে ভাত ও নতুন শাড়ি তুলে দিয়ে আজীবন তাঁর ভরণপোষণ ও যত্নের অঙ্গীকার করবেন — চিরন্তন বাঙালি রীতির এক মধুর মুহূর্ত।",
       },
       venue: { name: { en: "", bn: "" }, address: { en: "", bn: "" }, mapsQuery: "" },
     },
@@ -176,7 +176,7 @@ const weddingConfig = {
     },
     milestones: [
       {
-        date: { en: "June 2017", bn: "জুন ২০১৭" },
+        date: { en: "June 2016", bn: "জুন ২০১৬" },
         title: { en: "How we met", bn: "প্রথম দেখা" },
         text: {
           en: "It was love at first sight — we met in our English tuition class.",
